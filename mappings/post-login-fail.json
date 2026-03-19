@@ -1,0 +1,10 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/login"
+  },
+  "response": {
+    "status": 401,
+    "body": "Invalid username or password"
+  }
+}

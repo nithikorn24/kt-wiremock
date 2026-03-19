@@ -1,0 +1,15 @@
+{
+  "scenarioName": "Product Flow",
+  "requiredScenarioState": "LoggedIn",
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/product"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "product-3.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

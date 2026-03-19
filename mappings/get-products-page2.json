@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/products",
+    "queryParameters": {
+      "page": {
+        "equalTo": "2"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "products-page2.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "page": 2,
+  "total": 6,
+  "products": [
+    {
+      "id": 104,
+      "name": "Laptop Stand",
+      "price": 650,
+      "stock": 20
+    },
+    {
+      "id": 105,
+      "name": "Noise Cancelling Headphones",
+      "price": 2990,
+      "stock": 5
+    },
+    {
+      "id": 106,
+      "name": "Webcam Full HD",
+      "price": 1200,
+      "stock": 8
+    }
+  ]
+}

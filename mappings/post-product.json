@@ -1,0 +1,13 @@
+{
+  "scenarioName": "Product Flow",
+  "requiredScenarioState": "LoggedIn",
+  "newScenarioState": "ProductAdded",
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/product"
+  },
+  "response": {
+    "status": 201,
+    "body": "product created"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scenarioName": "Product Flow",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "LoggedIn",
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/login",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$[?(@.username == 'bank' && @.password == '1234')]"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "login-response.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}
